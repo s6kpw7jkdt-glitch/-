@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>من أنا؟ | ريناد حسن حمدي</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: linear-gradient(135deg, #fff7fb, #fce4ec);
+      color: #59384a;
+      line-height: 1.8;
+    }
+    header {
+      padding: 42px 20px 34px;
+      text-align: center;
+      background: linear-gradient(135deg, #e8a9c4, #c98bb2);
+      color: white;
+      border-radius: 0 0 34px 34px;
+      box-shadow: 0 5px 18px #b8759733;
+    }
+    header .flower { font-size: 38px; }
+    h1 { margin: 8px 0 0; font-size: 2.2rem; }
+    header p { margin: 8px 0 0; }
+    main { width: min(900px, 92%); margin: 26px auto 45px; }
+    section {
+      background: #fff;
+      margin: 18px 0;
+      padding: 22px;
+      border: 1px solid #f3d5e2;
+      border-radius: 22px;
+      box-shadow: 0 5px 16px #9b58701a;
+    }
+    h2 { color: #b45f89; margin-top: 0; }
+    .name { font-size: 1.35rem; font-weight: bold; color: #9e4e78; }
+    .lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .mini { background: #fff6fa; border-radius: 16px; padding: 16px; }
+    li { padding: 3px 0; }
+    a { color: #a44878; font-weight: bold; }
+    .photo {
+      width: 150px; height: 150px; margin: 10px auto 0;
+      display: grid; place-items: center; border-radius: 50%;
+      background: #fde6f0; border: 4px solid #edbfd2; font-size: 65px;
+    }
+    form { display: grid; gap: 12px; max-width: 480px; }
+    label { font-weight: bold; }
+    input {
+      width: 100%; padding: 11px 12px; border: 1px solid #e7bfd0;
+      border-radius: 11px; font: inherit; background: #fffafd;
+    }
+    button {
+      border: 0; border-radius: 12px; padding: 12px 18px;
+      background: #bd7096; color: white; font: inherit; font-weight: bold;
+      cursor: pointer;
+    }
+    .note { font-size: .9rem; color: #806474; }
+    footer { text-align: center; padding: 18px; color: #91677d; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="flower">🌸</div>
+    <h1>من أنا؟</h1>
+    <p>مرحباً بكم في موقعي الشخصي</p>
+  </header>
+
+  <main>
+    <section style="text-align:center">
+      <div class="photo" aria-label="رسمة زهرة">🌷</div>
+      <h2>نبذة عني</h2>
+      <div class="name">ريناد حسن حمدي</div>
+      <p>
+        أنا ريناد، طالبة في المرحلة الثانوية. أحب التعلم واكتساب المهارات الجديدة،
+        وأسعى دائماً إلى تطوير نفسي واكتشاف أشياء مفيدة وممتعة.
+      </p>
+    </section>
+
+    <div class="lists">
+      <section class="mini">
+        <h2>هواياتي</h2>
+        <ol>
+          <li>الرسم والتلوين</li>
+          <li>القراءة</li>
+          <li>التصميم</li>
+        </ol>
+      </section>
+      <section class="mini">
+        <h2>أشياء أحبها</h2>
+        <ul>
+          <li>اللون الوردي</li>
+          <li>التصوير</li>
+          <li>الأشياء الجميلة والبسيطة</li>
+        </ul>
+      </section>
+    </div>
+
+    <section>
+      <h2>منصتي المدرسية</h2>
+      <p>يمكنك زيارة منصة مدرستي من الرابط التالي:</p>
+      <a href="https://schools.madrasati.sa/" target="_blank" rel="noopener">الدخول إلى منصة مدرستي</a>
+    </section>
+
+    <section>
+      <h2>نموذج تجريبي</h2>
+      <form onsubmit="event.preventDefault(); alert('تم إرسال النموذج التجريبي بنجاح!');">
+        <div>
+          <label for="username">اسم المستخدم</label>
+          <input id="username" type="text" placeholder="اكتبي اسم المستخدم" required>
+        </div>
+        <div>
+          <label for="password">كلمة المرور</label>
+          <input id="password" type="password" placeholder="اكتبي كلمة مرور تجريبية" required>
+        </div>
+        <div>
+          <label for="email">البريد الإلكتروني</label>
+          <input id="email" type="email" placeholder="name@example.com" required>
+        </div>
+        <button type="submit">إرسال</button>
+      </form>
+      <p class="note">هذا نموذج للعرض المدرسي فقط؛ لا تكتبي فيه كلمة مرورك أو بريدك الحقيقي. النموذج لا يحفظ البيانات ولا يرسلها إلى أي جهة.</p>
+    </section>
+  </main>
+
+  <footer>صُمم بحب ♡ | ريناد حسن حمدي</footer>
+</body>
+</html>
